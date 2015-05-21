@@ -13,7 +13,7 @@ It has been developed by Sergio Lucia, Alexandru Tatulea-Codrean and Sebastian E
 
 2. Download DO-MPC (`git clone https://github.com/do-mpc/do-mpc.git do-mpc`)
 
-3. Test the examples (`cd do-mpc/code/examples; python do-mpc.py`)
+3. Test the examples (`cd do-mpc/code/examples/CSTR; python do-mpc.py`)
 
 # Citing DO-MPC
 If you use DO-MPC for published work please cite it as:
