@@ -9,9 +9,12 @@ DO-MPC strongly relies on third-party software. Especially the whole code is bas
 It has been developed by Sergio Lucia, Alexandru Tatulea-Codrean and Sebastian Engell during the time working at the Chair of Process Dynamics and Operations at TU Dortmund, Germany.
 <BR>
 # Installation Instructions
-1. Install the required third party-software: CasADi, Python, IPOPT. The easiest way is to install a precompiled version of CasADi (see [CasADi Installation Instructions](https://github.com/casadi/casadi/wiki/InstallationInstructions))
+1. Install the required third party-software: CasADi, Python, IPOPT. The easiest way is to install a precompiled version of CasADi (see [CasADi Installation Instructions](https://github.com/casadi/casadi/wiki/InstallationInstructions)). This can be done for Linux Mac and Windows.
 
-2. Download DO-MPC (`git clone https://github.com/do-mpc/do-mpc.git do-mpc`)
+2. Download DO-MPC:
+
+* In Linux & Mac: `git clone https://github.com/do-mpc/do-mpc.git do-mpc`
+* In Windows: Download git for Windows from [here] (https://git-scm.com/downloads) and proceed as for Linux or download the code directly as a .zip file directly from [here] (https://github.com/do-mpc/do-mpc/archive/master.zip)
 
 3. Test the examples (`cd do-mpc/code/examples/CSTR; python do-mpc.py`)
 
@@ -20,8 +23,8 @@ If you use DO-MPC for published work please cite it as:
 
 S. Lucia, A. Tatulea-Codrean, C. Schoppmeyer, and S. Engell.  Fast, Efficient and Sustainable Development of Robust NMPC Solutions. Submitted to _IEEE Transactions on Control Systems Technology_, 2015.
 # Get Started in 60 Minutes
-1. Write the model equations in the file `model_template.py`
-2. Describe the Optimal Control Problem (OCP) in the file `model_template.py`. The OCP description contains:
+1. Write the model equations in the file `template_model.py`
+2. Describe the Optimal Control Problem (OCP) in the file `template_model.py`. The OCP description contains:
     - Initial Condition
     - Cost function
     - Constraints
