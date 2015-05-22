@@ -15,7 +15,7 @@ It has been developed by Sergio Lucia, Alexandru Tatulea-Codrean and Sebastian E
   * In Linux & Mac: `git clone https://github.com/do-mpc/do-mpc.git do-mpc`
   * In Windows: Download git for Windows from [here] (https://git-scm.com/downloads) and proceed as for Linux or download the code directly as a .zip file directly from [here] (https://github.com/do-mpc/do-mpc/archive/master.zip)
 
-3. Test the examples (`cd do-mpc/code/examples/CSTR; python do-mpc.py`)
+3. Test the examples `cd do-mpc/code/examples/CSTR; python do-mpc.py`
 
 # Citing DO-MPC
 If you use DO-MPC for published work please cite it as:
