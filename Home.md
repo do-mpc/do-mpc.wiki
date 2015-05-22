@@ -12,9 +12,8 @@ It has been developed by Sergio Lucia, Alexandru Tatulea-Codrean and Sebastian E
 1. Install the required third party-software: CasADi, Python, IPOPT. The easiest way is to install a precompiled version of CasADi (see [CasADi Installation Instructions](https://github.com/casadi/casadi/wiki/InstallationInstructions)). This can be done for Linux Mac and Windows.
 
 2. Download DO-MPC:
-
-* In Linux & Mac: `git clone https://github.com/do-mpc/do-mpc.git do-mpc`
-* In Windows: Download git for Windows from [here] (https://git-scm.com/downloads) and proceed as for Linux or download the code directly as a .zip file directly from [here] (https://github.com/do-mpc/do-mpc/archive/master.zip)
+  * In Linux & Mac: `git clone https://github.com/do-mpc/do-mpc.git do-mpc`
+  * In Windows: Download git for Windows from [here] (https://git-scm.com/downloads) and proceed as for Linux or download the code directly as a .zip file directly from [here] (https://github.com/do-mpc/do-mpc/archive/master.zip)
 
 3. Test the examples (`cd do-mpc/code/examples/CSTR; python do-mpc.py`)
 
