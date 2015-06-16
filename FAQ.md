@@ -1,5 +1,7 @@
-#FAQ - Frequently asked questions
+#Frequently asked questions - FAQ
 ---
+This page tries to answer some of the most frequently asked questions. If you have any problem when using DO-MPC, please do not hesitate to contact us. We will do our best to provide you with a quick answer.
+
 ## - I have a CasADi error, what should I do?
 Make sure that you have installed the version 2.2 or 2.3 of CasADi. DO-MPC only works with those versions. We will make our best to keep the code updated as long as CasADi gets developed.
 
