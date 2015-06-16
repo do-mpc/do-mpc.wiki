@@ -34,3 +34,6 @@ S. Lucia, A. Tatulea-Codrean, C. Schoppmeyer, and S. Engell.  Fast, Efficient an
 7. Run DO-MPC using `python do-mpc.py`
 
 For more information you can download a preliminary user guide from [here](https://github.com/do-mpc/do-mpc/blob/master/documentation/user_guide.pdf)
+
+# FAQ
+Go [here](https://github.com/do-mpc/do-mpc/wiki/FAQ) for a list of the most frequently asked questions
