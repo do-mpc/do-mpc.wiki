@@ -6,5 +6,7 @@ Make sure that you have installed the version 2.2 or 2.3 of CasADi. DO-MPC only 
 ## - I have a Python error, what should I do?
 Make sure that you have installed 2.7.x version of Python. DO-MPC has been completetly tested only for these versions.
 
+## - My optimization runs very slow, what should I do?
+The precompiled version of IPOPT that comes with CasADi uses 'mumps' as linear solver. To achieve a much better performance (sometimes even orders of magnitude faster) it is highly recommended to install better linear solvers, as the one provided by HSL. More details and instructions can be red [here] (http://www.hsl.rl.ac.uk/ipopt/)
 ******
 Please do not hesitate to contact us in case of any problem when using DO-MPC
