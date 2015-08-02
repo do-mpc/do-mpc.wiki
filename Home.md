@@ -20,7 +20,7 @@ It has been developed by Sergio Lucia, Alexandru Tatulea-Codrean and Sebastian E
 # Citing DO-MPC
 If you use DO-MPC for published work please cite it as:
 
-S. Lucia, A. Tatulea-Codrean, C. Schoppmeyer, and S. Engell.  Fast, Efficient and Sustainable Development of Robust NMPC Solutions. Submitted to _IEEE Transactions on Control Systems Technology_, 2015.
+S. Lucia, A. Tatulea-Codrean, C. Schoppmeyer, and S. Engell.  An Environment for the Efficient Testing and Implementation of Robust NMPC. In _Proc. of the 2014 IEEE Multi-conference on Systems and Control_, pages 1843-1848, Antibes, France, 2014
 # Get Started in 60 Minutes
 1. Write the model equations in the file `template_model.py`
 2. Describe the Optimal Control Problem (OCP) in the file `template_model.py`. The OCP description contains:
