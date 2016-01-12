@@ -6,7 +6,7 @@ DO-MPC is a set of Python scripts for the easy, efficient and modular implementa
 
 DO-MPC strongly relies on third-party software. Especially the whole code is based on the use of [CasADi](https://github.com/casadi/casadi/wiki) for the formulation of the problem and on [IPOPT](https://projects.coin-or.org/Ipopt) for the solution of the resulting nonlinear programming problems.
 
-It has been developed by Sergio Lucia, Alexandru Tatulea-Codrean and Sebastian Engell during the time working at the Chair of Process Dynamics and Operations at TU Dortmund, Germany.
+It has been developed by Sergio Lucia and Alexandru Tatulea-Codrean during the time working at the Chair of Process Dynamics and Operations at TU Dortmund, Germany.
 <BR>
 # Installation Instructions
 1. Install the required third party-software: CasADi, Python, IPOPT. The easiest way is to install a precompiled version of CasADi (see [CasADi Installation Instructions](https://github.com/casadi/casadi/wiki/InstallationInstructions)). This can be done for Linux Mac and Windows.
