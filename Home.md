@@ -11,14 +11,14 @@ It has been developed by Sergio Lucia and Alexandru Tatulea-Codrean during the t
 # Installation Instructions
 1. Install the required third party-software: CasADi, Python, IPOPT. The easiest way is to install a precompiled version of CasADi (see [CasADi Installation Instructions](https://github.com/casadi/casadi/wiki/InstallationInstructions)). This can be done for Linux Mac and Windows.
 
-2. Download DO-MPC:
+2. Download **do-mpc**:
   * In Linux & Mac: `git clone https://github.com/do-mpc/do-mpc.git do-mpc`
   * In Windows: Download git for Windows from [here] (https://git-scm.com/downloads) and proceed as for Linux or download the code directly as a .zip file directly from [here] (https://github.com/do-mpc/do-mpc/archive/master.zip)
 
 3. Test the examples `cd do-mpc/code/examples/CSTR; python do-mpc.py`
 
-# Citing DO-MPC
-If you use DO-MPC for published work please cite it as:
+# Citing **do-mpc**
+If you use **do-mpc** for published work please cite it as:
 
 S. Lucia, A. Tatulea-Codrean, C. Schoppmeyer, and S. Engell.  An Environment for the Efficient Testing and Implementation of Robust NMPC. In _Proc. of the 2014 IEEE Multi-conference on Systems and Control_, pages 1843-1848, Antibes, France, 2014
 # Get Started in 60 Minutes
