@@ -1,10 +1,10 @@
-# Welcome to the DO-MPC wiki!
+# Welcome to the **do-mpc** wiki!
 
-<img src="https://github.com/sergiolucia/DO-MPC/blob/master/documentation/logo_v1.png" width="200" alt="A view of Earth from space." 
+<img src="https://github.com/do-mpc/DO-MPC/blob/master/documentation/logo_v2.png" width="200" alt="do-mpc logo." 
   align="right">
-DO-MPC is a set of Python scripts for the easy, efficient and modular implementation of Nonlinear Model Predictive Control (NMPC) and in particular of Robust NMPC methods. DO-MPC divides the implementation of an NMPC controller into four modules (_model, optimizer, observer and simulator_). With this classification the implementation of a new NMPC requires only the redefinition of the corresponding module. In addition we provide automatic design of a multi-stage NMPC algorithm to consider explicitly uncertainty in the model.   
+**do-mpc** is a set of Python scripts for the easy, efficient and modular implementation of Nonlinear Model Predictive Control (NMPC) and in particular of Robust NMPC methods. **do-mpc** divides the implementation of an NMPC controller into four modules (_model, optimizer, observer and simulator_). With this classification the implementation of a new NMPC requires only the redefinition of the corresponding module. In addition we provide automatic design of a multi-stage NMPC algorithm to consider explicitly uncertainty in the model.   
 
-DO-MPC strongly relies on third-party software. Especially the whole code is based on the use of [CasADi](https://github.com/casadi/casadi/wiki) for the formulation of the problem and on [IPOPT](https://projects.coin-or.org/Ipopt) for the solution of the resulting nonlinear programming problems.
+**do-mpc** strongly relies on third-party software. Especially the whole code is based on the use of [CasADi](https://github.com/casadi/casadi/wiki) for the formulation of the problem and on [IPOPT](https://projects.coin-or.org/Ipopt) for the solution of the resulting nonlinear programming problems.
 
 It has been developed by Sergio Lucia and Alexandru Tatulea-Codrean during the time working at the Chair of Process Dynamics and Operations at TU Dortmund, Germany.
 <BR>
@@ -31,7 +31,7 @@ S. Lucia, A. Tatulea-Codrean, C. Schoppmeyer, and S. Engell.  An Environment for
 4. Describe the simulator parameters in the file `template_simulator.py`
 5. Describe the observer in the file `template_observer.py`
 6. Choose the plotting of the results by modifying `template_simulator.py`
-7. Run DO-MPC using `python do-mpc.py`
+7. Run **do-mpc** using `python do-mpc.py`
 
 For more information you can download a preliminary user guide from [here](https://github.com/do-mpc/do-mpc/blob/master/documentation/user_guide.pdf)
 
