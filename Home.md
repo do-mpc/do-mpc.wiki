@@ -37,3 +37,11 @@ S. Lucia, A. Tatulea-Codrean, C. Schoppmeyer, and S. Engell.  Rapid development 
 
 # FAQ
 Go [here](https://github.com/do-mpc/do-mpc/wiki/FAQ) for a list of the most frequently asked questions
+
+# Acknowledgements
+
+Several people have contributed to the ideas and development of **do-mpc**. We want especially thank:
+- Joel Andersson
+- Christian Schoppmeyer
+- Sankaranarayanan Subramanian
+- Daniel Haßkerl
