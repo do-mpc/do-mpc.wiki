@@ -42,7 +42,7 @@ Go [here](https://github.com/do-mpc/do-mpc/wiki/FAQ) for a list of the most freq
 
 Several people have contributed to the ideas and development of **do-mpc**. We want to thank especially:
 * For their advice: 
-    - Joel Anderson
+    - Joel Andersson
     - Sebastian Engell
 * For test cases, debugging, improvment ideas: 
     - Christian Schoppmeyer
