@@ -41,9 +41,14 @@ Go [here](https://github.com/do-mpc/do-mpc/wiki/FAQ) for a list of the most freq
 # Acknowledgements
 
 Several people have contributed to the ideas and development of **do-mpc**. We want to thank especially:
-- Joel Andersson
-- Christian Schoppmeyer
-- Sebastian Engell
-- Sankaranarayanan Subramanian
-- Daniel Haßkerl
-- Sakthi Thangavel
+* For their advice: 
+    - Joel Anderson
+    - Sebastian Engell
+* For test cases, debugging, improvment ideas: 
+    - Christian Schoppmeyer
+    - Sankaranarayanan Subramanian
+    - Sakthi Thangavel
+    - Daniel Haßkerl
+    - Clemens Lindscheid
+
+* The DAE implementation in v2.0 of **do-mpc** is a contribution of Daniel Haßkerl, as described [here](https://www.researchgate.net/publication/309337997_Steady-state_optimization_and_nonlinear_model-predictive_control_of_a_reactive_distillation_process_using_the_software_platform_do-mpc). 
