@@ -4,7 +4,7 @@
   align="right">
 **do-mpc** is a set of Python scripts for the easy, efficient and modular implementation of Nonlinear Model Predictive Control (NMPC) and in particular of Robust NMPC methods. **do-mpc** divides the implementation of an NMPC controller into four modules (_model, optimizer, observer and simulator_). With this classification the implementation of a new NMPC requires only the redefinition of the corresponding module. In addition we provide automatic design of a multi-stage NMPC algorithm to consider explicitly uncertainty in the model.   
 
-**do-mpc** strongly relies on third-party software. Especially the whole code is based on the use of [CasADi](https://github.com/casadi/casadi/wiki) for the formulation of the problem and on [IPOPT](https://projects.coin-or.org/Ipopt) for the solution of the resulting nonlinear programming problems.
+**do-mpc** strongly relies on third-party software. Especially the whole code is based on the use of [CasADi](https://github.com/casadi/casadi/wiki) for the formulation of the problem and on [Ipopt](https://projects.coin-or.org/Ipopt) for the solution of the resulting nonlinear programming problems.
 
 It has been developed by Sergio Lucia and Alexandru Tatulea-Codrean during the time working at the Chair of Process Dynamics and Operations at TU Dortmund, Germany.
 <BR>
