@@ -33,7 +33,7 @@ S. Lucia, A. Tatulea-Codrean, C. Schoppmeyer, and S. Engell.  Rapid development 
 6. Choose the plotting of the results by modifying `template_simulator.py`
 7. Run **do-mpc** using `python do-mpc.py`
 
-[//]: # (For more information you can download a preliminary user guide from [here](https://github.com/do-mpc/do-mpc/blob/master/documentation/user_guide.pdf))
+[//]: <> # (For more information you can download a preliminary user guide from [here](https://github.com/do-mpc/do-mpc/blob/master/documentation/user_guide.pdf))
 
 # FAQ
 Go [here](https://github.com/do-mpc/do-mpc/wiki/FAQ) for a list of the most frequently asked questions
@@ -44,7 +44,7 @@ Several people have contributed to the ideas and development of **do-mpc**. We w
 * For their advice: 
     - Joel Andersson
     - Sebastian Engell
-* For test cases, debugging, improvment ideas: 
+* For test cases, debugging, improvement ideas: 
     - Christian Schoppmeyer
     - Sankaranarayanan Subramanian
     - Sakthi Thangavel
