@@ -9,7 +9,7 @@
 It has been developed by Sergio Lucia and Alexandru Tatulea-Codrean during the time working at the Chair of Process Dynamics and Operations at TU Dortmund, Germany.
 <BR>
 # Installation Instructions
-1. Install the required third party-software: CasADi, Python, IPOPT. The easiest way is to install a precompiled version of CasADi (see [CasADi Installation Instructions](https://github.com/casadi/casadi/wiki/InstallationInstructions)). This can be done for Linux Mac and Windows.
+1. Install the required third party-software: CasADi, Python, IPOPT. The easiest way is to install a precompiled version of CasADi (see [CasADi Installation Instructions](https://github.com/casadi/casadi/wiki/InstallationInstructions)). This can be done for Linux, Mac and Windows. Please note that the current do-mpc version works for CasADi 3.4.4.
 
 2. Download **do-mpc**:
   * In Linux & Mac: `git clone https://github.com/do-mpc/do-mpc.git do-mpc`
