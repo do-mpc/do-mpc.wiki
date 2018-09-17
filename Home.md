@@ -22,7 +22,7 @@ If you use **do-mpc** for published work please cite it as:
 
 S. Lucia, A. Tatulea-Codrean, C. Schoppmeyer, and S. Engell.  Rapid development of modular and sustainable nonlinear model predictive control solutions. _Control Engineering Practice_, 60:51-62, 2017.
 
-Please do not forget to cite other software that is also used in your solution, in case you also use it (CasADi, Ipopt, ...).
+Please do not forget to cite other software that it is used within do-mpc, in case you also use it (CasADi, Ipopt, ...).
 # Get Started in 60 Minutes
 1. Write the model equations in the file `template_model.py`
 2. Describe the Optimal Control Problem (OCP) in the file `template_model.py`. The OCP description contains:
