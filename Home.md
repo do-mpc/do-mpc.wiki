@@ -1,4 +1,4 @@
-Please see the full documentation of **do-mpc** [here](https://do-mpc.readthedocs.io/en/latest/)
+Please see the full documentation of **do-mpc** [here](https://www.do-mpc.com)
 
 # Acknowledgements
 
