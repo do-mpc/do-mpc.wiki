@@ -4,18 +4,17 @@ The sphinx documentation can be compiled locally to test formatting, links etc.
 
 ### Preparation
 
-Install the following python packages:
+See the requirements file (``requirements.txt``) and make sure you have installed all the dependencies for compiling the documentation, e.g.:
 
 - ``sphinx``, install from [conda](https://anaconda.org/anaconda/sphinx)
 - ``nbsphinx`` (to compile jupyter notebooks), install from [conda](https://anaconda.org/conda-forge/nbsphinx)
 - ``sphinx-copybutton`` (to copy code with a single click), install from [conda](https://anaconda.org/conda-forge/sphinx-copybutton)
-- ``sphinx_rtd_theme`` (the read the docs theme for sphinx), install from [conda](https://anaconda.org/conda-forge/sphinx_rtd_theme)
 
 ### Compile
 
 1. Activate the Python environment where all these packages are installed
-2. Navigate to the path ``/do-mpc/documentation/source``
-3. Execute the batch script ``make.bat`` with:
+2. Navigate to the path ``/do-mpc/documentation/``
+3. Execute the batch script ``make.bat`` from the terminal with activated environment:
 
 ```
 make html
